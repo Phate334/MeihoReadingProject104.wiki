@@ -1,5 +1,5 @@
 使用要申請服務的Google帳號進入[Google Cloud console](https://console.cloud.google.com/)並建立新專案，
-點擊建立專案後輸入一個唯一的ID，此ID會做為網站的網址一部分。
+點擊建立專案後輸入一個唯一的ID，此ID會做為網站的網址一部分。ex. http://projectID.appspot.com/
 
 ![Google App Engine](https://phate334.github.io/MeihoReadingProject104/imgs/console-create.png)
 
