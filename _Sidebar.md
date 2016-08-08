@@ -1,2 +1,3 @@
 * [首頁](https://github.com/Phate334/MeihoReadingProject104/wiki)
-* 準備測試環境
+* [準備測試環境](https://github.com/Phate334/MeihoReadingProject104/wiki/%E6%BA%96%E5%82%99%E6%B8%AC%E8%A9%A6%E7%92%B0%E5%A2%83)
+* 申請GAE專案
