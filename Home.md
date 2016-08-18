@@ -7,4 +7,4 @@
 3. [如何在本機測試網站](https://github.com/Phate334/MeihoReadingProject104/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E6%9C%AC%E6%A9%9F%E6%B8%AC%E8%A9%A6%E7%B6%B2%E7%AB%99)
 4. [開始上傳網站](https://github.com/Phate334/MeihoReadingProject104/wiki/%E9%96%8B%E5%A7%8B%E4%B8%8A%E5%82%B3%E7%B6%B2%E7%AB%99)
 
-5. 如何將課程資料放入網站中
+* 如何將課程資料放入網站中
